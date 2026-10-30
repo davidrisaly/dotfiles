@@ -1,0 +1,103 @@
+[theme]
+builtin = "Catppuccin"
+
+[wallpaper.default]
+path = "/home/vid/Pictures/c074a6f75598d7a43d9953ad83ceabc7.jpg"
+#
+[bar]
+order = ["main"]              # layer-shell creation order
+#
+[bar.default]
+background_opacity = 0.7         # 0.0 (transparent) to 1.0 (opaque)
+capsule = true
+start = ["session", "clock", "workspaces"]
+center = ["notifications", "media"]
+end = ["network", "bluetooth", "volume", "brightness", "battery"]
+
+[widget.bluetooth]
+show_label = true
+
+[backdrop]
+enabled        = true
+blur_intensity = 0.5    # 0.0 = no blur, 1.0 = maximum blur
+tint_intensity = 0.3    # 0.0 = no tint, 1.0 = fully opaque tint
+
+[lockscreen_widgets]
+enabled = true
+schema_version = 2
+widget_order = [ "lockscreen-login-box@eDP-1" ]
+
+    [lockscreen_widgets.grid]
+    cell_size = 16
+    major_interval = 4
+    visible = true
+
+    [lockscreen_widgets.widget."lockscreen-login-box@eDP-1"]
+    box_height = 70.0
+    box_width = 400.0
+    cx = 683.0
+    cy = 467.0
+    output = "eDP-1"
+    placement_height = 768.0
+    placement_width = 1366.0
+    rotation = 0.0
+    type = "login_box"
+
+        [lockscreen_widgets.widget."lockscreen-login-box@eDP-1".settings]
+        background_color = "surface_variant"
+        background_opacity = 0.88
+        background_radius = 12.0
+        center_password_text = false
+        input_opacity = 1.0
+        input_radius = 6.0
+        layout = "compact"
+        show_caps_lock = true
+        show_keyboard_layout = true
+        show_login_button = true
+        show_media = true
+        show_session_buttons = true
+        show_unlock_hint = true
+        show_weather = true
+
+[shell.panel]
+launcher_placement = "attached"
+open_near_click_control_center = true
+open_near_click_launcher = true
+open_near_click_session = true
+open_near_click_wallpaper = true
+
+[[shell.session.actions]]
+action = "lock"
+countdown_seconds = 0.0
+enabled = true
+shortcut = "l"
+variant = "default"
+
+[[shell.session.actions]]
+action = "logout"
+countdown_seconds = 0.0
+enabled = true
+shortcut = "e"
+variant = "default"
+
+[[shell.session.actions]]
+action = "lock_and_suspend"
+countdown_seconds = 0.0
+enabled = true
+shortcut = "u"
+variant = "default"
+
+[[shell.session.actions]]
+action = "reboot"
+countdown_seconds = 0.0
+enabled = true
+shortcut = "r"
+variant = "default"
+
+[[shell.session.actions]]
+action = "shutdown"
+countdown_seconds = 0.0
+enabled = true
+shortcut = "s"
+variant = "destructive"
+
