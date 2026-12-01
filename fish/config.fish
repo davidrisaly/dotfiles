@@ -1,7 +1,7 @@
 function fish_greeting
 end
 function fish_prompt
-    printf "%s%s%s # " (set_color cyan) (prompt_pwd) (set_color normal)
+    printf "%s%s%s %% " (set_color cyan) (prompt_pwd) (set_color normal)
 end
 
 alias hx="helix"
