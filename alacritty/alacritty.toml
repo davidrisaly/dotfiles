@@ -1,11 +1,25 @@
-[window]
-opacity = 0.95
-
-[font]
-normal = { family = "JetBrainsMono Nerd Font", style = "Regular" }
-size = 15
-
 [general]
 import = [
-    "theme.toml"
+    # "~/.cache/wal/colors-alacritty.toml"
+    "./catppuccin-mocha.toml"
+    # "./gruvbox.toml"
 ]
+
+[colors.primary]
+background = "#251d24"
+foreground = "#c8c6c8"
+
+[colors.cursor]
+text = "#251d24"
+cursor = "#c8c6c8"
+
+[window]
+opacity = 0.85
+
+[font]
+normal = {
+  #family = "JetBrainsMono Nerd Font",
+  family = "Maple Mono NF",
+  style = "Regular"
+}
+size = 15

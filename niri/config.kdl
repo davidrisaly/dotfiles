@@ -110,7 +110,7 @@ window-rule {
 window-rule {
     match app-id="Alacritty"
     background-effect {
-        blur true
+        // blur true
     }
 }
 
